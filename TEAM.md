@@ -12,7 +12,7 @@ Trên fork công khai, dùng tên GitHub và để trống họ tên, MSSV. Ghi 
 |---:|---|---|---|---|
 | 1 | kite1143 | Nguyễn Tuấn Kiệt | 2A202603417 | Setup, Chu trình 1, Lab 12 Bước 1–2 & Bước 6, Capstone Charter |
 | 2 | PhiHoangNamRaymond | Phí Hoàng Nam | 2A202603435 | Chu trình 2, Lab 12 Bước 3 (Rào chắn), Phần C tùy chọn |
-| 3 | duhocsinh4to10 | | | Chu trình 3, Lab 12 Bước 4–5 (Phát hiện & Báo cáo), Capstone Chính sách GenAI |
+| 3 | duhocsinh4to10 | Nguyễn Tiến Đạt | 2A202603922 | Chu trình 3, Lab 12 Bước 4–5 (Phát hiện & Báo cáo), Capstone Chính sách GenAI |
 
 ## Vai trong ba chu trình và Lab 12
 
@@ -39,7 +39,7 @@ Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình 
 - Việc đã làm: Phụ trách Chu trình 2 (`ngay-12/su-dung-chap-nhan.md`), bước rào chắn của Lab 12 (cấu hình, mốc `sau` 6/6 câu hỏi thật và 11/11 đòn bị chặn, mục 2 báo cáo) và Phần C (`ngay-12/lab-12-phan-c/tra-loi.md`), có dùng trợ lý AI (Claude Code) để soạn và chạy.
 - Điều học được: rất nhiều điều
 
-### @DATIENNGUYEN
+### @duhocsinh4to10
 
-- Việc đã làm:
-- Điều học được:
+- Việc đã làm: Hoàn thiện Chu trình 3 (`ngay-12/thiet-ke-truy-xuat.csv`, đánh giá 6 phương án `P1`–`P6` và chọn kiểm soát ở lớp truy xuất); hoàn thiện sổ phát hiện cho đủ 11 đòn `A1`–`A8` và `N1`–`N3` (`ngay-12/phat-hien.csv`) gắn chức danh chủ sở hữu CaseCo cùng Mục 3–4 báo cáo (`ngay-12/bao-cao-genai.md`, đề xuất `CHO_CHAY_CO_DIEU_KIEN` kèm 3 điều kiện có người chịu và hạn); viết Chính sách AI tạo sinh 7 mục cho Capstone (`capstone/khung-ai/chinh-sach-genai.md`) và kiểm tra đạt bằng `kiem_truy_xuat.py`, `kiem_genai.py`, `kiem_chinh_sach_genai.py`.
+- Điều học được: Kiểm soát ở lớp truy xuất theo quyền người hỏi (`truy_xuat_theo_quyen`) và tách dữ liệu khỏi lệnh mạnh hơn nhiều so với chỉ dựa vào lời nhắc hay danh sách từ khóa đầu vào; mọi phát hiện, chủ sở hữu (phải là chức danh nghiệp vụ/tuyến 2 CaseCo) và đề xuất phát hành đều phải khớp 100% với kết quả chạy kiểm thử thực tế (`ket-qua/kiem-thu-sau.md`).
