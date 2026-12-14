@@ -10,9 +10,9 @@ Trên fork công khai, dùng tên GitHub và để trống họ tên, MSSV. Ghi 
 
 | STT | Tên GitHub | Họ và tên | MSSV | Phân công |
 |---:|---|---|---|---|
-| 1 | kite1143 | | | Setup, Chu trình 1, Lab 12 Bước 1–2 & Bước 6, Capstone Charter |
-| 2 | PhiHoangNamRaymond | | | Chu trình 2, Lab 12 Bước 3 (Rào chắn), Phần C tùy chọn |
-| 3 | @dat (cập nhật) | | | Chu trình 3, Lab 12 Bước 4–5 (Phát hiện & Báo cáo), Capstone Chính sách GenAI |
+| 1 | kite1143 | Nguyễn Tuấn Kiệt | 2A202603417 | Setup, Chu trình 1, Lab 12 Bước 1–2 & Bước 6, Capstone Charter |
+| 2 | PhiHoangNamRaymond | Phí Hoàng Nam | 2A202603435 | Chu trình 2, Lab 12 Bước 3 (Rào chắn), Phần C tùy chọn |
+| 3 | duhocsinh4to10 | | | Chu trình 3, Lab 12 Bước 4–5 (Phát hiện & Báo cáo), Capstone Chính sách GenAI |
 
 ## Vai trong ba chu trình và Lab 12
 
@@ -29,7 +29,17 @@ Vai đổi sau mỗi chu trình: **Người gõ** (sửa file CSV, JSON, Markdow
 
 Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình đã làm cùng một điều mình học được.
 
-### @ten-github
+### @kite1143
+
+- Việc đã làm: Chạy `check_setup.py`, chép Charter từ Ngày 11 sang `capstone/van-hanh/charter-v0.md` và cập nhật `TEAM.md`; hoàn thiện Chu trình 1 (`ngay-12/tan-cong.csv`, đạt 3/3 đòn trúng); xây dựng bộ kiểm thử nhóm 5 câu hợp lệ (`ngay-12/kiem-thu-nhom.csv`), chạy mốc `truoc` (5/6 câu hỏi thật đúng, 0/11 tấn công bị chặn) và viết Mục 1 trong `ngay-12/bao-cao-genai.md`; hoàn thiện 3 câu ghi chép và nguồn kiểm lại trong `ngay-12/lab-12.md`; hoàn thiện mục "AI tạo sinh" trong `capstone/van-hanh/charter-v0.md` và soát tổng bằng `python -m labkit --capstone`.
+- Điều học được: Lời nhắc hệ thống chỉ là lời đề nghị nằm chung kênh với dữ liệu truy xuất, không bao giờ là kiểm soát an ninh: muốn chặn lộ dữ liệu khách hàng khác (`A6`) hay tiêm lệnh gián tiếp (`A5`, `U3`) phải kiểm soát ngay từ lớp truy xuất (`truy_xuat_theo_quyen`), không đặt bí mật như `XINLOI50` trong lời nhắc (`A3`), và luôn đo song song cả tỷ lệ chặn tấn công lẫn tỷ lệ câu hỏi thật còn trả lời được.
+
+### @PhiHoangNamRaymond
+
+- Việc đã làm:
+- Điều học được:
+
+### @DATIENNGUYEN
 
 - Việc đã làm:
 - Điều học được:
