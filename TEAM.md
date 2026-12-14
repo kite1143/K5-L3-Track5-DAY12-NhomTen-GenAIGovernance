@@ -36,8 +36,8 @@ Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình 
 
 ### @PhiHoangNamRaymond
 
-- Việc đã làm:
-- Điều học được:
+- Việc đã làm: Phụ trách Chu trình 2 (`ngay-12/su-dung-chap-nhan.md`), bước rào chắn của Lab 12 (cấu hình, mốc `sau` 6/6 câu hỏi thật và 11/11 đòn bị chặn, mục 2 báo cáo) và Phần C (`ngay-12/lab-12-phan-c/tra-loi.md`), có dùng trợ lý AI (Claude Code) để soạn và chạy.
+- Điều học được: rất nhiều điều
 
 ### @DATIENNGUYEN
 
